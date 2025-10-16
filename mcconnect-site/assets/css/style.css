@@ -1,0 +1,32 @@
+
+:root{
+  --brand:#C30000;
+  --ink:#222222;
+  --muted:#6c757d;
+  --bg:#ffffff;
+  --soft:#F5F5F5;
+}
+*{box-sizing:border-box;}
+body{font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);}
+a{text-decoration:none}
+.navbar .nav-link{font-weight:500}
+.navbar .nav-link.active{color:var(--brand)}
+.btn-brand{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn-brand:hover{filter:brightness(.95);color:#fff}
+.bg-brand-50{background: #f7d9d9}
+.hero{background:linear-gradient(180deg,#fff, #fff 60%, #f9f9f9);}
+.hero-img{max-height:360px;object-fit:cover}
+.stat{font-weight:700;font-size:2rem}
+.stat-label{color:var(--muted)}
+.cta-panel{background:var(--brand)}
+.team-photo{width:140px;height:140px;object-fit:cover}
+.team-card .team-photo{border:6px solid #fff; box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.object-fit-cover{object-fit:cover}
+footer .fa-brands, footer .fa-solid{transition:transform .15s ease-in-out}
+footer a:hover i{transform:translateY(-2px)}
+/* Smooth scroll */
+html{scroll-behavior:smooth}
+
+/* Active nav highlighting */
+.navbar .nav-link{color:#333}
+.navbar .nav-link:hover{color:var(--brand)}
